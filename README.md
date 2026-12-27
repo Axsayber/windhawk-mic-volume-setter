@@ -11,7 +11,7 @@
 
 </div>
 
-![Mic Volume Setter — how it works](./images/how-it-works.png)
+![Mic Volume Setter — how it works](https://raw.githubusercontent.com/Axsayber/windhawk-mods/main/mods/images/mic-volume-setter-how-it-works.png)
 
 This mod manages **recording devices** (microphones) only — it never touches playback device volumes.
 

@@ -1,5 +1,7 @@
 # Mic Volume Setter (multi-device)
 
+![Mic Volume Setter — how it works](./images/how-it-works.png)
+
 A [Windhawk](https://windhawk.net) mod that sets volume for several microphones at once, plus a global volume for the rest. It manages recording devices only — playback volumes are never touched.
 
 **Version:** 1.1 · **Author:** Axsayber · **Mod ID:** `mic-volume-setter`
